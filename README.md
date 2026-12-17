@@ -1,1 +1,0 @@
-# BIK20303-Group1-SDD
